@@ -37,7 +37,7 @@ int main(){
 	}
 	
 	printf("\nAverage waiting time=%.2f",a_wt);
-	printf("\nAverage Turnaround time =%.??2f\n",a_tat);
+	printf("\nAverage Turnaround time =%.2f\n",a_tat);
 	
 	
 	return 0;
